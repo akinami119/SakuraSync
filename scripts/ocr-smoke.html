@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SakuraSync OCR smoke</title></head>
+<body>
+<script type="module">
+  import { recognizeScreenshots } from "/ocr-smoke/ocr.bundle.js";
+
+  window.runOcr = async (paths) => {
+    const files = [];
+    for (const p of paths) {
+      const resp = await fetch(p);
+      const blob = await resp.blob();
+      files.push(new File([blob], p.split("/").pop(), { type: blob.type }));
+    }
+    const docs = await recognizeScreenshots(files, () => {});
+    return docs.map((d) => ({ name: d.name, entries: d.entries.map((e) => e.title) }));
+  };
+  window.ocrReady = true;
+</script>
+</body></html>

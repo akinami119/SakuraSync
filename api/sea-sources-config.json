@@ -1,0 +1,15 @@
+{
+  "__sea": true,
+  "senkuro": {
+    "api": "https://api.senkuro.me/graphql",
+    "origin": "https://senkuro.me",
+    "userAgent": "SakuraSync/0.1",
+    "delayMs": 350,
+    "timeoutMs": 25000
+  },
+  "shikimori": {
+    "api": "https://shikimori.one/api",
+    "userAgent": "SakuraSync/0.1",
+    "timeoutMs": 25000
+  }
+}
