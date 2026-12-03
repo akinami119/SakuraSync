@@ -10,7 +10,11 @@
 ![AI](https://img.shields.io/badge/AI-local%20SmolVLM2-8b8b9e?style=flat-square)
 
 </div>
+## 🧑‍💻 О проекте
 
+SakuraSync — независимый **vibe-coding проект**, созданный [akinami119](https://github.com/akinami119) с использованием ИИ-инструментов в процессе разработки.
+
+Проект развивается как личная инициатива автора.
 ---
 
 SakuraSync читает скриншоты вашей библиотеки манги (ПК и мобильные, с любых сайтов), распознаёт названия, закладки и прогресс локальным OCR, сверяет тайтлы с базой **Senkuro** и собирает готовый бэкап для **Tachimanga (iOS)** и **Mihon / Tachiyomi (Android)**.
